@@ -1,0 +1,22 @@
+{
+  "name": "school-mcp",
+  "version": "1.0.0",
+  "description": "Personal MCP server connecting Claude to StudentVue",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "latest",
+    "studentvue": "latest",
+    "dotenv": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "typescript": "latest",
+    "ts-node": "latest",
+    "@types/node": "latest"
+  }
+}
